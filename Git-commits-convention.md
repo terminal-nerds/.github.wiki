@@ -68,7 +68,7 @@ chore: ⬆️ Upgrade dependencies
 feat(packages/eslint-config): ✨ Add support for `React`
 ```
 
-### Commits messages in the PR
+### Commits messages in the Pull Request
 
 📩 As for the pushed commits messages convention inside the Pull Request...
 _whatever helps you sail your boat_. 😉\
@@ -92,8 +92,8 @@ you learn and understand about how it works. These are recommended resources:
 
 ## Writing a commit message
 
-✍️ There is more than one way to write a commit message.\
-**We are Terminal Nerds!!!, so, obviously we recommend [using CLI](#using-cli)**.
+There is more than one way to write a commit message.
+**We are Terminal Nerds 🤓!!!, so, obviously we recommend [using CLI](#using-cli)**.
 
 ### Using CLI
 
